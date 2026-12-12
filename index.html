@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReversedRecipes — clone recipes reverse-engineered from labels</title>
+<meta name="description" content="Clone recipes reverse-engineered from nutrition labels, ingredient lists and mass balance.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site">
+  <a class="brand" href="#/">ReversedRecipes</a>
+  <span class="tagline">reconstructed from labels, not from marketing</span>
+</header>
+
+<main id="app">
+  <p class="loading">Loading recipes…</p>
+</main>
+
+<noscript>
+  <p class="loading">This site renders recipes from JSON in your browser, so it needs JavaScript.
+  The raw data is in <a href="recipes/">recipes/</a>.</p>
+</noscript>
+
+<footer class="site">
+  <p>Reverse-engineered in the kitchen, validated against the label.
+  Recipe data lives as <code>schema.org/Recipe</code> JSON-LD in
+  <a href="https://github.com/P4tches/ReversedRecipes/tree/main/recipes">recipes/</a>.</p>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

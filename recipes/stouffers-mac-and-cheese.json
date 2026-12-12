@@ -1,0 +1,152 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Reverse-Engineered STOUFFER'S Macaroni & Cheese",
+  "alternateName": "Label-Accurate Stouffer's-Style Mac & Cheese",
+  "description": "A reverse-engineered clone of STOUFFER'S frozen Macaroni & Cheese, derived from the official label: 143 kcal, 6.2 g fat, 15.3 g carbohydrate, 6.2 g protein and 372 mg sodium per 100 g. The defining traits are a thin, milk-forward, salty-tangy cheddar sauce in which cheese is only 11.7% of the product, a flour roux (not emulsifying salts) as the sole real stabilizer, xanthan gum for freeze-thaw stability, and a 70:30 blend of cheddar and cold-pack club cheese. It also matches the label's 118 mg calcium and 128 mg potassium per 100 g (schema.org's NutritionInformation has no fields for those two minerals).",
+  "recipeCategory": "Main Course",
+  "keywords": [
+    "stouffer's copycat",
+    "macaroni and cheese",
+    "frozen mac and cheese",
+    "reverse engineered recipe",
+    "club cheese",
+    "cheddar sauce"
+  ],
+  "recipeCuisine": "American",
+  "prepTime": "PT20M",
+  "cookTime": "PT45M",
+  "totalTime": "PT65M",
+  "recipeYield": "8 portions of 225 g (about 1.8 kg total; equivalent to 5 1/3 packages of 340 g)",
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Large pot for pasta"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Heavy 3-4 L saucepan"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Balloon whisk"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Box grater"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Food processor (only if making club cheese from scratch)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "9x13 in baking dish, or eight 340 g freezer-safe trays"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Instant-read thermometer"
+    }
+  ],
+  "recipeIngredient": [
+    "270 g elbow macaroni, dry (about 2 1/2 cups; semolina preferred)",
+    "520 g skim milk (about 2 cups plus 2 tbsp)",
+    "295 g water (about 1 1/4 cups)",
+    "148 g sharp cheddar cheese, grated (about 1 1/2 cups, 5 1/4 oz)",
+    "63 g cheddar club cheese or cold-pack cheddar spread (2 1/4 oz) — see step 1 for a 60-second homemade version",
+    "50 g bleached all-purpose flour (1/3 cup plus 1 tbsp)",
+    "34 g soybean oil or other neutral oil (2 1/2 tbsp)",
+    "12 g fine sea salt (2 tsp)",
+    "7 g unsalted butter (1 1/2 tsp)",
+    "1.8 g potassium chloride salt substitute, e.g. Nu-Salt (1/3 tsp; optional)",
+    "2 g xanthan gum (2/3 tsp)",
+    "1 g yeast extract, e.g. Marmite (1/4 tsp; optional)",
+    "2 g lemon juice (1/2 tsp), standing in for the label's lactic acid",
+    "1 pinch annatto or ground turmeric, for color (optional)",
+    "Salt for the pasta water (about 1 tbsp; not counted in the nutrition)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToSection",
+      "name": "Make the club cheese",
+      "itemListElement": [
+        {
+          "@type": "HowToStep",
+          "text": "Skip this step if using store-bought cold-pack cheese. Otherwise process 55 g cheddar, 8 g water and 0.8 g salt in a food processor to a smooth paste. Do not heat it — cold blending without heat is what defines club cheese, and it is why this sauce stays smooth without sodium phosphate. Do not substitute Velveeta, which brings emulsifying salts the real product does not use."
+        }
+      ]
+    },
+    {
+      "@type": "HowToSection",
+      "name": "Cook the pasta",
+      "itemListElement": [
+        {
+          "@type": "HowToStep",
+          "text": "Bring a large pot of water to a rolling boil and add about 1 tbsp salt. Add the 270 g dry elbow macaroni and boil for exactly 6 minutes: the pasta should still be firm with a chalky core."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Drain and do not rinse. The residual starch helps the sauce cling, and the pasta will finish hydrating in the sauce."
+        }
+      ]
+    },
+    {
+      "@type": "HowToSection",
+      "name": "Build the sauce",
+      "itemListElement": [
+        {
+          "@type": "HowToStep",
+          "text": "In a heavy 3-4 L saucepan, heat the 34 g oil and 7 g butter over medium-low until the butter foaming subsides. Whisk in the 50 g flour and cook 2-3 minutes until it smells toasted rather than raw."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Whisk in the 520 g skim milk and 295 g water in a steady stream to avoid lumps. Raise the heat and simmer 4 minutes, whisking, until the sauce coats the back of a spoon. This gelatinizes the flour; skipping it is the main cause of a thin, gritty sauce later."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pull the pan off the heat. Add the 148 g grated cheddar and 63 g club cheese and stir until fully melted and smooth. Keep the heat off — cheddar above about 85 C (185 F) is what makes a sauce break."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Stir in the 12 g salt, 1.8 g potassium chloride, 1 g yeast extract, 2 g lemon juice and the optional pinch of annatto. Sift the 2 g xanthan gum over the surface while whisking hard, then whisk 30 seconds more to fully hydrate it."
+        }
+      ]
+    },
+    {
+      "@type": "HowToSection",
+      "name": "Combine and bake or freeze",
+      "itemListElement": [
+        {
+          "@type": "HowToStep",
+          "text": "Fold the drained pasta into the sauce. The mixture will look distinctly too loose — this is correct. The finished product is about 72% moisture by design, and the pasta absorbs the excess as it bakes."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "To serve fresh: scrape into a 9x13 in dish and bake uncovered at 175 C (350 F) for 25-30 minutes, until bubbling at the edges and lightly set in the center."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "To match the frozen product: divide into eight 340 g portions in freezer-safe trays, cool completely, and freeze. Bake from frozen, covered, at 175 C (350 F) for 50 minutes, then rest 5 minutes. This mirrors the manufacturer's own For One instructions."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Rest 5 minutes before serving and stir once to re-emulsify the surface. Both cooking paths must reach 74 C (165 F) internal temperature."
+        }
+      ]
+    }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 cup (225 g)",
+    "calories": "321 calories",
+    "fatContent": "13.9 grams",
+    "saturatedFatContent": "6.0 grams",
+    "cholesterolContent": "29 milligrams",
+    "sodiumContent": "840 milligrams",
+    "carbohydrateContent": "34.5 grams",
+    "fiberContent": "1.4 grams",
+    "sugarContent": "4.0 grams",
+    "proteinContent": "13.9 grams"
+  },
+  "comment": "Per 100 g this works out to 143 kcal, 6.2 g fat, 2.7 g saturated fat, 15.3 g carbohydrate, 0.6 g fiber, 1.8 g sugars, 6.2 g protein, 373 mg sodium, 118 mg calcium, 129 mg potassium and 13 mg cholesterol — within label rounding of the official STOUFFER'S figures (143 / 6.2 / 2.7 / 15.3 / 0.5 / 1.9 / 6.2 / 372 / 118 / 128 / 12.3). A 340 g portion lands at 485 kcal, 21.1 g fat, 52 g carbohydrate and 1269 mg sodium against the labeled 480, 21, 51 and 1280."
+}
