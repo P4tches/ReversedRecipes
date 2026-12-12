@@ -181,6 +181,30 @@ use the holdouts (sat fat, sugars, fiber) as the diagnostic.
 - Name the tuning knobs and what to change — and never "fix" a thin sauce with
   more cheese when the label says the fat budget is already spent.
 
+### 4.1 Voice — reference document, not conversation
+
+The published JSON is a technical record. It is read next to a scale, and it is
+indexed by search engines. Write it the way a spec sheet is written.
+
+- **Instructions are imperative and terse.** One action per sentence, then the
+  reason as a subordinate clause: "Cool below 50 °C (120 °F), then stir in the
+  7 g citric acid; the flavor volatiles are lost if added hot."
+- **No second person.** Never "you want", "you'll need", "do not eyeball it".
+  Address the cook only through the imperative.
+- **No rhetorical questions or asides.** Not "Too tart? Take citric acid down",
+  not "that's the tea, bestie", not "here's the tea".
+- **No editorialising, jokes, exclamation marks or emoji.** No commentary about
+  other people's recipes, no "the classic clone failure", no "quietly rules
+  out". State the inference and the number.
+- **Same register in `description` and `comment`:** third person, declarative,
+  no "we", no hedging filler ("an honest ±10%…", "stated rather than smoothed
+  over"). Uncertainty is stated as a bracket, not as a confession.
+- **Section names are short labels,** not sentences: "Brew the tea", "Build
+  the concentrate", "Dilute and serve", "Adjustments" — not "Tuning the
+  knobs", "Let's get started", "Now for the fun part".
+- The reason still goes in the step (§4). Brevity is not permission to drop it;
+  the register changes, the content does not.
+
 ## 5. Validate, then publish
 
 - Recompute the finished dish forward from the ingredient grams and compare
@@ -239,6 +263,8 @@ use the holdouts (sat fat, sugars, fiber) as the diagnostic.
 Field rules:
 
 - **Durations** are ISO 8601 (`PT45M`, `PT1H5M`). Never `"45 minutes"`.
+- **Prose register** is a technical reference, not a chat: imperative steps,
+  no second person, no rhetorical questions, no jokes. See §4.1.
 - **`recipeInstructions`** is `HowToSection`(s), each with `name` +
   `itemListElement` of `HowToStep`s carrying only `text` (+ optional `name`).
   `position` is a `ListItem` property — do not put it on `HowToStep`.
