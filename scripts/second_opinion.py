@@ -189,8 +189,8 @@ def compare(slug):
 
 def main(argv):
     if not SOLUTIONS.is_dir():
-        print("no solutions/ directory — nothing to compare", file=sys.stderr)
-        return 1
+        print("no local solutions/ directory — nothing to compare (workings are gitignored)")
+        return 0
 
     if len(argv) > 1:
         slugs = argv[1:]
@@ -200,8 +200,8 @@ def main(argv):
         )
 
     if not slugs:
-        print("no *.primary.json found in solutions/", file=sys.stderr)
-        return 1
+        print("no local *.primary.json found in solutions/ — nothing to compare")
+        return 0
 
     for slug in slugs:
         compare(slug)

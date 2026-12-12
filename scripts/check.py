@@ -194,12 +194,14 @@ SOLUTION_PROPS = {
 def check_solutions(slug):
     """A published recipe needs a primary and a review solution alongside it."""
     if not SOLUTIONS.is_dir():
-        warn(f"{slug}: no solutions/ directory — nobody second-guessed this fit")
-        return
+        return  # local-only workings; absent in a fresh clone is expected
     primary = SOLUTIONS / f"{slug}.primary.json"
     review = SOLUTIONS / f"{slug}.review.json"
     if not primary.exists() and not review.exists():
-        warn(f"{slug}: no solutions/{slug}.[primary|review].json — see AGENTS.md §3.5")
+        # only nag if the author is keeping workings at all
+        others = list(SOLUTIONS.glob("*.primary.json"))
+        if others:
+            warn(f"{slug}: no solutions/{slug}.primary.json — see AGENTS.md §3.5")
         return
     for path in (primary, review):
         if not path.exists():

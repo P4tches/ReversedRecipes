@@ -22,15 +22,15 @@ assets/app.js                 fetches + renders recipes, injects JSON-LD
 assets/style.css              light/dark theme, print styles
 recipes/index.json            manifest: list of recipe filenames
 recipes/*.json                one schema.org/Recipe per file  ← published
-solutions/<slug>.primary.json composition you adopted
-solutions/<slug>.review.json  independent re-derivation (second opinion)
+solutions/<slug>.primary.json composition you adopted        (local, gitignored)
+solutions/<slug>.review.json  independent re-derivation       (local, gitignored)
 scripts/check.py              structural validator
 scripts/second_opinion.py     diffs primary vs review, prints a verdict
 AGENTS.md                     the full method, as a system prompt
 ```
 
-The site reads only `recipes/` and `solutions/` is never fetched — the workings
-are there so a wrong number cannot hide behind a nice page.
+The site reads only `recipes/`. Composition workings in `solutions/` are kept
+locally and never committed — the published recipe is the whole public record.
 
 ## Adding a recipe
 

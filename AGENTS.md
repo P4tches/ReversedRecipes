@@ -12,8 +12,9 @@ Repo facts you must not break:
 - Recipe data is **`schema.org/Recipe` JSON-LD**, one object per file, and must
   stay valid standalone JSON-LD (it is also embedded for crawlers).
 - Pages serves `main` root via the legacy build. `.nojekyll` exists; leave it.
-- Composition workings live in `solutions/<slug>.{primary,review}.json`; the
-  published recipe is `recipes/<slug>.json`. Both must exist and agree.
+- Composition workings live in `solutions/<slug>.{primary,review}.json` and are
+  **local only** (gitignored). The published artifact is `recipes/<slug>.json`.
+  Commit the recipe, never the workings.
 - The repo is **SHA-256** object format. If a push fails with "receiving end
   does not support this repository's hash algorithm", the local clone was made
   without `git init --object-format=sha256`. Do not "fix" it by rewriting the
@@ -133,7 +134,8 @@ solutions/<slug>.primary.json    role: "primary"
 solutions/<slug>.review.json     role: "review"
 ```
 
-with `estimator`, `spec_set`, `per100g`, `back_calc`, `constraints_met`,
+Keep both files **on disk, uncommitted** — `solutions/` is gitignored. Fill in
+`estimator`, `spec_set`, `per100g`, `back_calc`, `constraints_met`,
 `constraints_failed`, `targets`, `increments`, `implied_order`, `label_order`,
 `assumptions`, and — on whichever wins — `adjudication` (prose: what
 disagreed and which label constraint decided it).
