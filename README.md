@@ -26,6 +26,16 @@ recipes/*.json        one schema.org/Recipe per file
 
 ## Adding a recipe
 
+**Read [`AGENTS.md`](AGENTS.md) first** — it is the full system prompt for the
+job: how to harvest a label, how to solve the composition by mass balance, how
+to validate, and the exact JSON contract. Validate before committing:
+
+```bash
+python3 scripts/check.py
+```
+
+Short version:
+
 1. Drop a file into `recipes/`, e.g. `recipes/oreo-cheesecake.json`, containing
    a valid `schema.org/Recipe` object. Only `name`, `recipeIngredient` and
    `recipeInstructions` are strictly required; the page also renders
@@ -58,6 +68,10 @@ python3 -m http.server 8000
   parenthetical note; anything else is shown as-is.
 - `comment` shows up in a "How close is it?" panel — use it for the
   model-vs-label validation.
+- `isBasedOn` lists the label sources you actually read (usually Wayback
+  captures of the brand page); the page renders them as "Label sources".
+- `scripts/check.py` enforces the property whitelist, manifest sync, ISO
+  durations, instruction shape and an Atwater sanity check.
 
 ## Current recipes
 

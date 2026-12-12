@@ -63,7 +63,7 @@
     "1 g yeast extract, e.g. Marmite (1/4 tsp; optional)",
     "2 g lemon juice (1/2 tsp), standing in for the label's lactic acid",
     "1 pinch annatto or ground turmeric, for color (optional)",
-    "Salt for the pasta water (about 1 tbsp; not counted in the nutrition)"
+    "1 tbsp salt, for the pasta water (not counted in the nutrition)"
   ],
   "recipeInstructions": [
     {
@@ -148,5 +148,10 @@
     "sugarContent": "4.0 grams",
     "proteinContent": "13.9 grams"
   },
+  "isBasedOn": [
+    "https://web.archive.org/web/20260711231035/https://www.goodnes.com/stouffers/products/macaroni-cheese-for-one/",
+    "https://web.archive.org/web/20260712054411/https://www.goodnes.com/stouffers/products/macaroni-cheese-family-size/",
+    "https://web.archive.org/web/20260613095420/https://www.goodnes.com/stouffers/products/macaroni-cheese-party-size/"
+  ],
   "comment": "Per 100 g this works out to 143 kcal, 6.2 g fat, 2.7 g saturated fat, 15.3 g carbohydrate, 0.6 g fiber, 1.8 g sugars, 6.2 g protein, 373 mg sodium, 118 mg calcium, 129 mg potassium and 13 mg cholesterol — within label rounding of the official STOUFFER'S figures (143 / 6.2 / 2.7 / 15.3 / 0.5 / 1.9 / 6.2 / 372 / 118 / 128 / 12.3). A 340 g portion lands at 485 kcal, 21.1 g fat, 52 g carbohydrate and 1269 mg sodium against the labeled 480, 21, 51 and 1280."
 }

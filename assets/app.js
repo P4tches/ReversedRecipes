@@ -162,6 +162,23 @@ function card(r) {
   </a>`;
 }
 
+// long archive URLs -> readable label
+function shortSource(url) {
+  try {
+    const u = new URL(url);
+    const inner = u.searchParams.get("url") || "";
+    const bits = [u.hostname.replace(/^www\./, "")];
+    if (/archive\.org$/.test(u.hostname) && inner) {
+      bits.push(new URL(inner).pathname.replace(/\/$/, "").split("/").pop());
+    } else {
+      bits.push(u.pathname.replace(/\/$/, "").split("/").pop() || "");
+    }
+    return bits.filter(Boolean).join(" / ");
+  } catch {
+    return url;
+  }
+}
+
 function renderNotFound(slug) {
   document.title = "Not found — ReversedRecipes";
   app.innerHTML = `<section class="hero">
@@ -217,7 +234,11 @@ function renderRecipe({ slug, data: d }) {
   const note = d.comment
     ? `<aside class="note"><h2>How close is it?</h2><p>${esc(d.comment)}</p></aside>`
     : "";
-  const source = first(d.url) || first(d.mainEntityOfPage?.["@id"]);
+  const sources = []
+    .concat(d.isBasedOn || [])
+    .concat(d.url || [])
+    .filter(Boolean)
+    .map(String);
   const desc = first(d.description);
 
   app.innerHTML = `<article class="recipe">
@@ -248,7 +269,9 @@ function renderRecipe({ slug, data: d }) {
       </section>
     </div>
     ${note}
-    ${source ? `<p class="hint">Source data: <a href="${esc(source)}">${esc(source)}</a></p>` : ""}
+    ${sources.length ? `<p class="hint">Label source${sources.length > 1 ? "s" : ""}: ${sources
+      .map((u, i) => `<a href="${esc(u)}">${esc(shortSource(u))}</a>`)
+      .join(" · ")}</p>` : ""}
   </article>`;
 
   // keep the machine-readable version available for crawlers that run JS
