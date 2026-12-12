@@ -1,0 +1,4 @@
+# Reviews on this repo must come from a code owner.
+# With "Require review from Code Owners" enabled, a PR touching anything
+# needs an approval from @P4tches before it can merge to main.
+* @P4tches
