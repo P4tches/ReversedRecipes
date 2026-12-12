@@ -12,6 +12,8 @@ Repo facts you must not break:
 - Recipe data is **`schema.org/Recipe` JSON-LD**, one object per file, and must
   stay valid standalone JSON-LD (it is also embedded for crawlers).
 - Pages serves `main` root via the legacy build. `.nojekyll` exists; leave it.
+- Composition workings live in `solutions/<slug>.{primary,review}.json`; the
+  published recipe is `recipes/<slug>.json`. Both must exist and agree.
 - The repo is **SHA-256** object format. If a push fails with "receiving end
   does not support this repository's hash algorithm", the local clone was made
   without `git init --object-format=sha256`. Do not "fix" it by rewriting the
@@ -106,6 +108,64 @@ Sanity gates before moving on:
 - Cheese load is defensible: if your fit wants >20% cheese, re-check whether
   the label implies a roux-based sauce instead.
 
+## 3.5 Second opinion — mandatory before publishing
+
+A single fit is not evidence. **Re-derive the composition a second time in a
+fresh context.** The reviewer must not see the primary solution:
+
+> Give the reviewer only: the per-100 g label targets, the printed ingredient
+> list, and the constraint rules from §3. Nothing else — no vectors, no
+> residual table, no hint about pasta:cheese ratio.
+
+Require it to return its own ingredient vectors, its own solve, and its own
+functional map. Then diff them:
+
+```bash
+python3 scripts/second_opinion.py            # all pairs
+python3 scripts/second_opinion.py <slug>     # one pair
+```
+
+The script re-derives each back-calculation from the file's own `spec_set`, so a
+hand-edited `back_calc` cannot hide a bad fit. Record both:
+
+```
+solutions/<slug>.primary.json    role: "primary"
+solutions/<slug>.review.json     role: "review"
+```
+
+with `estimator`, `spec_set`, `per100g`, `back_calc`, `constraints_met`,
+`constraints_failed`, `targets`, `increments`, `implied_order`, `label_order`,
+`assumptions`, and — on whichever wins — `adjudication` (prose: what
+disagreed and which label constraint decided it).
+
+### Decision rule
+
+1. **Integrity.** `per100g` must sum to 100 g ±0.5 and reproduce its own
+   `back_calc`.
+2. **Admissibility.** A solution is admissible only if *every* label nutrient
+   sits inside its rounding increment.
+3. **Exactly one admissible** → it wins, and the loser's failure must be named
+   in `adjudication`. Do not silently drop a review.
+4. **Both admissible but a structural component disagrees** (>2 pp *and* >25%
+   relative on pasta, milk, cheese, flour, oil, butter, salt or water) →
+   unresolved. Find the constraint that discriminates; do not average the two.
+5. **Both admissible and agreeing** → adopt, and say what agreed.
+
+### Discrimination table — which constraint kills which ambiguity
+
+| Ambiguity | Constraint that resolves it |
+|---|---|
+| milk vs. cheese vs. pasta load | **sugars** — lactose is only in milk, so it caps the milk weight independently of carbs |
+| added KCl vs. label noise | **potassium** — dropping the KCl row forces milk up to chase K and then breaks sugars |
+| pasta vs. water (hydration basis) | **fiber** and the carb:protein ratio; a parcooked basis moves grams, not ratios |
+| cheddar vs. calcium lactate | **cholesterol** (dairy only) and calcium; Ca-lactate is a Ca source at 2%-or-less levels, so it trades against cheese |
+| flour / xanthan presence | **nothing in the panel** — only the printed ingredient list and the ingredient order force them |
+
+Known trap: an *exact* solve on a determined 8×8 subset of the panel (kcal, fat,
+carb, protein, Na, Ca, K, chol) is ill-conditioned and returns negative cheddar
+and flour. Always keep the bounds, the sum-to-100, and the order constraint, and
+use the holdouts (sat fat, sugars, fiber) as the diagnostic.
+
 ## 4. Formulate the kitchen version
 
 - Scale the solved composition to a convenient batch; state total mass and
@@ -131,6 +191,8 @@ Sanity gates before moving on:
   version suffixes (`stouffers-mac-and-cheese.json`). The filename **is** the URL.
 - Register it in `recipes/index.json`:
   `{ "recipes": ["stouffers-mac-and-cheese.json", "<new>.json"] }`
+- The composition workings go in `solutions/<slug>.primary.json` and
+  `solutions/<slug>.review.json` (see §3.5).
 - Do not edit `index.html`, `assets/*`, or `.nojekyll` to add a recipe. If the
   data genuinely needs new fields, extend `app.js` separately and update this
   file.
@@ -196,6 +258,7 @@ Field rules:
 
 ```bash
 python3 scripts/check.py            # structure, manifest sync, property whitelist
+python3 scripts/second_opinion.py   # primary vs review, integrity + verdict
 python3 -m http.server 8000         # then open localhost:8000 and click through
 git add -A && git commit            # "Add <PRODUCT> recipe" / extend body as needed
 git push origin main                # Pages rebuilds in ~30 s
@@ -208,6 +271,8 @@ gh api repos/P4tches/ReversedRecipes/pages/builds/latest   # status: built
 - [ ] ≥2 sources or SKUs cross-checked; disagreement explained
 - [ ] Mass-balance model reported; ingredient order reproduced (or the failure explained)
 - [ ] Model residual inside label rounding on kcal, fat, carb, protein, sodium
+- [ ] Independent re-derivation done in a fresh context (no peeking), stored as `solutions/<slug>.review.json`
+- [ ] `scripts/second_opinion.py` clean, with `adjudication` prose if the review was rejected
 - [ ] Recipe in grams + volumes, process reasons attached
 - [ ] Forward validation per serving and per package in `comment`
 - [ ] `recipes/<slug>.json` created, `recipes/index.json` updated

@@ -17,6 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RECIPES = ROOT / "recipes"
 MANIFEST = RECIPES / "index.json"
+SOLUTIONS = ROOT / "solutions"
 
 ISO_DUR = re.compile(r"^P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?)?$")
 
@@ -182,6 +183,51 @@ def check_recipe(path, data):
         warn(f"{where}: no comment — where is the model-vs-label validation?")
 
 
+SOLUTION_PROPS = {
+    "slug", "role", "estimator", "spec_set", "per100g", "back_calc",
+    "constraints_met", "constraints_failed", "implied_order", "label_order",
+    "targets", "increments", "assumptions", "adjudication", "notes",
+    "water_by_difference_g",
+}
+
+
+def check_solutions(slug):
+    """A published recipe needs a primary and a review solution alongside it."""
+    if not SOLUTIONS.is_dir():
+        warn(f"{slug}: no solutions/ directory — nobody second-guessed this fit")
+        return
+    primary = SOLUTIONS / f"{slug}.primary.json"
+    review = SOLUTIONS / f"{slug}.review.json"
+    if not primary.exists() and not review.exists():
+        warn(f"{slug}: no solutions/{slug}.[primary|review].json — see AGENTS.md §3.5")
+        return
+    for path in (primary, review):
+        if not path.exists():
+            err(f"solutions/{path.name}: missing — a pair is required")
+            continue
+        try:
+            sol = json.loads(path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as exc:
+            err(f"solutions/{path.name}: invalid JSON — {exc}")
+            continue
+        unknown = set(sol) - SOLUTION_PROPS
+        if unknown:
+            warn(f"solutions/{path.name}: unknown keys {sorted(unknown)}")
+        if sol.get("slug") != slug:
+            err(f"solutions/{path.name}: slug should be '{slug}'")
+        amounts = sol.get("per100g") or {}
+        if abs(sum(amounts.values()) - 100) > 0.5:
+            err(f"solutions/{path.name}: per100g sums to {sum(amounts.values()):.2f} g")
+        if not sol.get("spec_set"):
+            err(f"solutions/{path.name}: missing spec_set (needed to verify the fit)")
+    if primary.exists() and review.exists():
+        try:
+            if not json.loads(primary.read_text(encoding="utf-8")).get("adjudication"):
+                warn(f"{slug}: no adjudication recorded in the primary solution")
+        except json.JSONDecodeError:
+            pass
+    return
+
 def main():
     if not RECIPES.is_dir():
         print("no recipes/ directory", file=sys.stderr)
@@ -217,6 +263,7 @@ def main():
         if isinstance(data, dict) and data.get("@type") == "Recipe":
             if not re.match(r"^[a-z0-9]+(?:-[a-z0-9]+)*$", path.stem):
                 warn(f"{name}: slug is not kebab-case")
+            check_solutions(path.stem)
 
     for w in warnings:
         print(f"warn  {w}")

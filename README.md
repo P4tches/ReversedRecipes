@@ -17,12 +17,20 @@ file can be embedded in a page, validated with Google's Rich Results Test, or
 imported by any recipe app.
 
 ```
-index.html            app shell
-assets/app.js         fetches + renders recipes, injects JSON-LD for crawlers
-assets/style.css      light/dark theme, print styles
-recipes/index.json    manifest: list of recipe filenames
-recipes/*.json        one schema.org/Recipe per file
+index.html                    app shell
+assets/app.js                 fetches + renders recipes, injects JSON-LD
+assets/style.css              light/dark theme, print styles
+recipes/index.json            manifest: list of recipe filenames
+recipes/*.json                one schema.org/Recipe per file  ← published
+solutions/<slug>.primary.json composition you adopted
+solutions/<slug>.review.json  independent re-derivation (second opinion)
+scripts/check.py              structural validator
+scripts/second_opinion.py     diffs primary vs review, prints a verdict
+AGENTS.md                     the full method, as a system prompt
 ```
+
+The site reads only `recipes/` and `solutions/` is never fetched — the workings
+are there so a wrong number cannot hide behind a nice page.
 
 ## Adding a recipe
 
@@ -31,7 +39,8 @@ job: how to harvest a label, how to solve the composition by mass balance, how
 to validate, and the exact JSON contract. Validate before committing:
 
 ```bash
-python3 scripts/check.py
+python3 scripts/check.py            # structure, manifest, property whitelist
+python3 scripts/second_opinion.py   # primary vs review, integrity + verdict
 ```
 
 Short version:
@@ -71,7 +80,11 @@ python3 -m http.server 8000
 - `isBasedOn` lists the label sources you actually read (usually Wayback
   captures of the brand page); the page renders them as "Label sources".
 - `scripts/check.py` enforces the property whitelist, manifest sync, ISO
-  durations, instruction shape and an Atwater sanity check.
+  durations, instruction shape, an Atwater sanity check, and the existence of a
+  primary/review solution pair.
+- `scripts/second_opinion.py` re-derives both back-calculations from each
+  solution file's own `spec_set` and reports component/nutrient disagreement,
+  exiting non-zero on an unresolved split.
 
 ## Current recipes
 
