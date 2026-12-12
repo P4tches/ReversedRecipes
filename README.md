@@ -91,3 +91,4 @@ python3 -m http.server 8000
 | Recipe | Source label | Fit |
 |---|---|---|
 | STOUFFER'S Macaroni & Cheese | 143 kcal / 6.2 g fat / 15.3 g carb / 372 mg Na per 100 g | all macros within label rounding |
+| SNAPPLE Raspberry Tea (1:3 concentrate) | 30.8 kcal / 7.59 g carb / 7.38 g sugars / 2.05 mg Na per 100 g, 37 mg caffeine per bottle | all declared nutrients within label rounding; ingredient order and caffeine reproduced |

@@ -1,0 +1,149 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Reverse-Engineered SNAPPLE Raspberry Tea Concentrate",
+  "alternateName": "Snapple-Style Raspberry Iced Tea Syrup (1:3)",
+  "description": "A reverse-engineered concentrate for SNAPPLE Raspberry Tea, built from the official label: 150 kcal, 37 g carbohydrate, 36 g sugars and 10 mg sodium per 16 fl oz bottle, with 37 mg caffeine and exactly five printed ingredients — filtered water, sugar, citric acid, tea, natural flavors. Per 100 g that is 30.8 kcal, 7.59 g carbohydrate, 7.38 g sugars and 2.05 mg sodium. The structural insight is the ingredient order: 'tea' sits *below* citric acid, so less than 0.9 g of tea enters a 488 g bottle — it is a tea extract, not a brewed-tea stream, and the drink is only about 0.13% tea solids. There is no juice, no colorant and no preservative in the formula; the raspberry note is entirely a natural flavor dosed under 0.5 g per bottle. One kilogram of 1:3 concentrate makes 4 kg of drink, matching the label per bottle and per 8 fl oz serving.",
+  "recipeCategory": "Beverage",
+  "recipeCuisine": "American",
+  "keywords": [
+    "snapple copycat",
+    "raspberry iced tea",
+    "iced tea concentrate",
+    "drink syrup",
+    "tea cordial",
+    "reverse engineered recipe"
+  ],
+  "prepTime": "PT10M",
+  "cookTime": "PT10M",
+  "totalTime": "PT1H",
+  "recipeYield": "1 kg of concentrate, diluting to 4 kg of drink (about 8 1/2 bottles of 16 fl oz)",
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Digital kitchen scale, 0.1 g resolution"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "1 L heatproof jug or measuring cup"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Fine-mesh sieve or a paper coffee filter"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "1 L bottle with a cap"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Instant-read thermometer"
+    }
+  ],
+  "recipeIngredient": [
+    "688 g water, for brewing (2 3/4 cups plus 1 tbsp)",
+    "15 g loose black tea, or 5 tea bags (about 7 tsp loose)",
+    "295 g granulated sugar (1 1/2 cups)",
+    "7 g citric acid, anhydrous (1 1/2 tsp)",
+    "4 g natural raspberry flavor extract, alcohol-based (1 tsp)",
+    "40 g water, for topping the concentrate up to weight (about 2 1/2 tbsp)",
+    "60 g frozen raspberries, for the fruit-forward variant only (about 1/2 cup; optional)",
+    "1 slice of lemon, or a few raspberries (to serve; optional)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToSection",
+      "name": "Brew the tea load",
+      "itemListElement": [
+        {
+          "@type": "HowToStep",
+          "text": "Bring the 688 g water to 95 °C (200 °F) — just off a rolling boil. Add the 15 g tea (or 5 bags), cover, and steep exactly 6 minutes."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Strain through a fine sieve into a jug and let the leaves drain without squeezing them. Twenty-two grams of leaf per litre is 2 1/2 times a standard infusion, and it is that strong for one reason: the concentrate is diluted 1:3, so in the glass this is a light tea \u2014 0.13% soluble solids, roughly 40% of a normal cup. Six minutes, not ten: you want the 5.3 g of tea solids and the ~310 mg of caffeine (about 37 mg per finished bottle, exactly what the label discloses) without the astringent tail that survives dilution and reads as stewed tea."
+        }
+      ]
+    },
+    {
+      "@type": "HowToSection",
+      "name": "Build the concentrate",
+      "itemListElement": [
+        {
+          "@type": "HowToStep",
+          "text": "Stir the 295 g sugar into the hot tea while it is still above 65 °C (150 °F). It should go clear within about a minute. You are making a 30 °Bx syrup; sugar left undissolved here is sugar that crystallises in the bottle later."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Cool to below 50 °C (120 °F), then stir in the 7 g citric acid and 4 g raspberry flavor. Both go in last: the acid is easier to dissolve in a cleared syrup, and the flavor is volatile — add it hot and the top notes that make it read as raspberry rather than 'red candy' boil off."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Top up to exactly 1000 g with the 40 g of water — you will need most of it, because 30-50 g of water stays behind in the spent leaves. The 1:3 dilution only holds if the concentrate mass is right, so weigh it rather than eyeballing it. Funnel into a clean bottle and refrigerate."
+        }
+      ]
+    },
+    {
+      "@type": "HowToSection",
+      "name": "Dilute and serve",
+      "itemListElement": [
+        {
+          "@type": "HowToStep",
+          "text": "Stir 250 g of concentrate into 750 g of cold water (a scant cup of concentrate — 222 mL — into 3 cups of water). That is 1 kg of drink, about two 16 fl oz bottles' worth. Stir until the syrup has fully dispersed, then chill."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve over ice. The commercial product has no cloud, so if yours looks hazy it is the tea's tannin-polysaccharide complex settling out — harmless, and it clears if you chill the concentrate overnight and pour off the sediment."
+        }
+      ]
+    },
+    {
+      "@type": "HowToSection",
+      "name": "Tuning the knobs",
+      "itemListElement": [
+        {
+          "@type": "HowToStep",
+          "text": "Too tart? Take citric acid down to 5.5 g. Do not fix it with sugar: the label spends its entire carbohydrate budget on 36 g of sugar per 488 g bottle. For scale, the old copycat habit of a full cup of sugar per quart of tea works out to about 21 g of sugar per 100 mL \u2014 nearly three times the 7.6 g per 100 mL this label allows."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Tea too weak or too strong? Adjust leaf mass within 12-18 g, not steep time. Caffeine is the one handle the label gives you (37 mg per bottle), and that bracket is the leaf's own caffeine variance, not a taste preference."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Flavor not bright enough? Stay under about 5 g of extract. It is the last ingredient on the printed list, which means it must weigh less than the tea — push it further and you have made raspberry cordial with a tea note, which is a different product."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "For the raspberry-forward variant, steep 60 g frozen raspberries with the tea and strain: it is closer to a fresh-fruit drink, but it adds about 2 g of sugar per kilogram of concentrate and a pectin haze, and the label's 'Added Sugars 36 g' equal to 'Total Sugars 36 g' says the real product contains no fruit at all."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Keep it refrigerated and use within 3-4 weeks. Do not add a preservative: sodium benzoate at a normal 0.05% would put roughly 38 mg of sodium into each bottle, against a label that says 10 mg total — the sodium number quietly rules out the preservative most copycats reach for."
+        }
+      ]
+    }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 bottle, 16 fl oz (488 g, made from 122 g concentrate)",
+    "calories": "150 calories",
+    "fatContent": "0 grams",
+    "saturatedFatContent": "0 grams",
+    "transFatContent": "0 grams",
+    "cholesterolContent": "0 milligrams",
+    "sodiumContent": "10 milligrams",
+    "carbohydrateContent": "37 grams",
+    "fiberContent": "0 grams",
+    "sugarContent": "36 grams",
+    "proteinContent": "0 grams"
+  },
+  "isBasedOn": [
+    "https://web.archive.org/web/20250116225022/https://www.snapple.com/products/snapple-raspberry-tea",
+    "https://web.archive.org/web/20230605211722/https://www.snapple.com/products/snapple-raspberry-tea",
+    "https://web.archive.org/web/20210924064948/https://www.snapple.com/products/snapple-raspberry-tea",
+    "https://web.archive.org/web/20231130215334/https://www.snapple.com/faq/snapple-raspberry-tea",
+    "https://www.fatsecret.com/calories-nutrition/snapple/raspberry-tea"
+  ],
+  "comment": "Per 100 g the model is 30.4 kcal, 7.63 g carbohydrate, 7.39 g sugars and 2.05 mg sodium against a label of 30.7 / 7.58 / 7.38 / 2.05 \u2014 inside the label's own rounding on every counted value (calories round to 5 kcal, carbohydrate and sugars to 0.5 g, sodium to 2.5 mg per bottle). Per 16 fl oz bottle that is 148.0 kcal, 37.2 g carbohydrate, 36.0 g sugars and 10.0 mg sodium against the labeled 150 / 37 / 36 / 10; per 8 fl oz, 74.0 / 18.6 / 18.0 / 5.0 against 75 / 18.5 / 18 / 5. The bottle is 473.18 mL of a 7.8 g/100 g dissolved-solids solution, so 1.031 g/mL and 487.8 g \u2014 the density step matters: skipping it inflates every per-100-g figure by 3%. Composition per 100 g: 7.38 g sucrose, 0.17 g citric acid, 0.13 g tea extract, 0.10 g natural flavor, 92.2 g water. Two label constraints do the real work. First the ingredient order: citric acid is printed before tea, so less than 0.9 g of tea enters a 488 g bottle \u2014 the tea arrives as an extract, not as a brewed-tea stream, and the drink is only 0.13% tea solids, about 40% of a normal cup of tea. That extract mass is then pinned by the caffeine disclosure: 37 mg per bottle at the 5.714% caffeine of instant tea (USDA FDC 173230) is 0.648 g of extract. Second, the 1 g gap between total carbohydrate (37 g) and sugars (36 g) is the citric acid: carbohydrate by difference counts the acidulant, and tea alone cannot put that gram there. Read that way the panel brackets citric acid at 0.65-1.12 g/bottle, with the ingredient order setting the floor; 0.85 g (1.8 g/L, pH about 2.9) sits inside it. Sodium: 10 mg and no printed sodium salt, so it arrives with the water at 21 mg/L \u2014 the label's own rounding bounds water-borne sodium to 17-28 mg/L, and that is what rules out sodium benzoate (38 mg of sodium per bottle at a normal 0.05%). Calcium (13.4 mg) and potassium (39.6 mg) per bottle come from the water and the tea; the panel prints neither, so they are carried but not fitted \u2014 schema.org's NutritionInformation has no fields for them anyway. What the label cannot determine, stated rather than smoothed over: the flavor mass (anything below the tea's 0.65 g/bottle satisfies the order; 0.49 g is a standard 0.1% dose), the citric acid inside its 0.65-1.12 g band, and the tea extract inside 0.53-0.82 g (the caffeine range of commercial instants). The formula is identical across the 2021-01, 2023-06 and 2025-01 captures of the brand page, matches Snapple's own FAQ figure (150 kcal, 36 g of sugar per bottle), and the 20 oz retailer panel (190 kcal, 46 g carbohydrate) is the same 7.7 g per 100 mL within rounding. The independent re-derivation agreed on sucrose to 0.01% and water to 0.03 g/100 g and independently concluded that 'tea' must be an extract, but assumed 4.21% caffeine in that extract \u2014 which at the USDA 5.714% would put 50 mg of caffeine in a bottle whose label says 37. The caffeine disclosure decided the tea row; its flavor mass, chosen only to close the dissolved-solids basis, is left flagged as undetermined rather than averaged in."
+}
