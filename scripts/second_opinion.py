@@ -42,12 +42,20 @@ KEYS = ["kcal", "fat", "sat", "carb", "fib", "sug", "prot", "Na", "Ca", "K", "ch
 STRUCTURAL = {
     "pasta_cooked", "skim_milk", "cheddar", "club_cheese", "flour",
     "soy_oil", "butter", "salt", "water",
+    # dilute products (beverages) carry their whole formula in trace amounts
+    "sucrose", "sugar", "citric_acid", "tea_solids", "tea", "natural_flavor",
 }
 
 ABS_TOL = 2.0     # percentage points
 REL_TOL = 0.25    # fraction of the larger value
 SUM_TOL = 0.5
 FIT_TOL = 0.05
+
+# A component below TRACE g/100 g can never be separated by a label, so the
+# absolute 2 pp test would make every dilute-product pair look resolved. For
+# those the relative test alone applies, with TRACE_ABS as the noise floor.
+TRACE = 1.0       # g/100 g
+TRACE_ABS = 0.02  # g/100 g
 
 errors = []
 notes = []
@@ -138,7 +146,17 @@ def compare(slug):
         if abs(d) > 0.001 or flag:
             print(f"  {n:16s}{a:9.2f}{b:9.2f}{d:+9.2f}{rel*100:7.0f}%{flag}")
 
-    disagree = [n for n in names if (n in STRUCTURAL and abs(pa.get(n, 0) - ra.get(n, 0)) > ABS_TOL and pct(pa.get(n, 0), ra.get(n, 0)) > REL_TOL)]
+    def structural_disagrees(n):
+        a, b = pa.get(n, 0.0), ra.get(n, 0.0)
+        if n not in STRUCTURAL or pct(a, b) <= REL_TOL:
+            return False
+        # trace components are judged by the relative test alone
+        return abs(a - b) > (ABS_TOL if max(a, b) >= TRACE else TRACE_ABS)
+
+    disagree = [n for n in names if structural_disagrees(n)
+                and max(pa.get(n, 0.0), ra.get(n, 0.0)) >= TRACE]
+    trace_disagree = [n for n in names if structural_disagrees(n)
+                      and max(pa.get(n, 0.0), ra.get(n, 0.0)) < TRACE]
     agree = [n for n in STRUCTURAL if n in pa and n in ra and n not in disagree]
 
     print("\n  nutrient       primary   review    label   +-inc")
@@ -183,6 +201,19 @@ def compare(slug):
         print("\n  VERDICT: UNRESOLVED (both fit, different structure) -> ERROR")
         print("  hint: sugars separates milk from cheese; potassium separates KCl;")
         print("        fiber separates pasta; the printed ingredient list separates flour/xanthan.")
+    elif trace_disagree:
+        if not primary.get("adjudication"):
+            errors.append(
+                f"{slug}: both admissible, trace-component disagreement on "
+                f"{', '.join(sorted(trace_disagree))}, and no adjudication recorded"
+            )
+            print(f"\n  VERDICT: trace disagreement on {', '.join(sorted(trace_disagree))}"
+                  " with no adjudication -> ERROR")
+        else:
+            print(f"\n  VERDICT: ADOPTED — both fit the label; trace-component disagreement on "
+                  f"{', '.join(sorted(trace_disagree))} is below the label's own "
+                  f"resolution (all < {TRACE:g} g/100 g) and is adjudicated:")
+            print(f"  why: {primary['adjudication'].split('. ')[0]}.")
     else:
         print(f"\n  VERDICT: ADOPTED — both fit the label and agree on {len(agree)} structural components")
 
