@@ -1,0 +1,184 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Reverse-Engineered McDonald's World Famous Fries",
+  "alternateName": "McDonald's-Style Beef-Flavored French Fries",
+  "description": "A reverse-engineered clone of McDonald's US World Famous Fries, derived from the official panel: 294.7 kcal, 13.8 g fat, 39.6 g carbohydrate, 3.7 g fiber, 4.6 g protein and 239.5 mg sodium per 100 g, with 598.6 mg potassium and 13.8 mg calcium. The product is 46.7% potato solids, 38.4% water, 13.5% fry oil and about 1.3% additives. The printed order potatoes > oil > dextrose > sodium acid pyrophosphate > salt is reproduced at 0.33 / 0.31 / 0.27 g per 100 g; the 0 g sugars label caps dextrose below 0.46 g/100 g, and the printed order then caps SAPP and salt below dextrose. The sodium label requires at least a small beef-flavor sodium contribution, and the model places the flavor at 3.1% of the oil. Texture is a blanch, a 165 °C par-fry, a freeze and a 190 °C final fry; color is the SAPP/dextrose dip. The model reproduces the per-serving panel within FDA rounding and is consistent with the per-100-g panels across the 2022, 2025 and 2026 captures once per-serving rounding is accounted for.",
+  "recipeCategory": "Side Dish",
+  "recipeCuisine": "American",
+  "keywords": [
+    "mcdonald's copycat",
+    "world famous fries",
+    "french fries",
+    "beef-flavored fries",
+    "sodium acid pyrophosphate",
+    "double-fried fries",
+    "reverse engineered recipe"
+  ],
+  "prepTime": "PT40M",
+  "cookTime": "PT15M",
+  "totalTime": "PT3H",
+  "recipeYield": "10 medium orders of 108.6 g (about 1.09 kg)",
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Deep fryer or 5-6 L heavy pot"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Instant-read thermometer"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Wire cooling rack"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "0.01 g digital kitchen scale"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Slotted spoon or spider"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Chef's knife and cutting board"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Freezer-safe tray"
+    }
+  ],
+  "recipeIngredient": [
+    "2450 g Russet Burbank or Shepody potatoes, peeled and cut into 6.35 mm batons (about 3.1 kg whole; 5 1/2 lb)",
+    "1500 g fry oil blend, 45% canola / 25% corn / 25% soybean / 5% partially hydrogenated soybean (the par-fry and final fry absorb about 147 g, which is the oil counted in the nutrition)",
+    "48 g beef flavor or beef tallow (3.1% of the oil; about 4.7 g is carried into the fries)",
+    "3.6 g dextrose (about 3/4 tsp)",
+    "3.4 g sodium acid pyrophosphate, food grade (about 3/4 tsp)",
+    "2.9 g fine sea salt (about 1/2 tsp)",
+    "120 g water, for the SAPP and dextrose dip (about 1/2 cup)",
+    "4 L water, for blanching (not counted in the nutrition)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToSection",
+      "name": "Cut and blanch",
+      "itemListElement": [
+        {
+          "@type": "HowToStep",
+          "text": "Cut the 2450 g peeled potatoes into 6.35 mm (1/4 in) square batons about 7 cm long. Uniform thickness is the only way the interior and the crust finish together; a 1 mm variation leaves thick pieces pale and thin pieces brittle."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Rinse the batons in cold water for 10 minutes, changing the water once. Surface starch clouds the frying oil and gels into a gummy crust."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Heat 4 L water to 80 °C (176 °F). Add the batons and hold 5 minutes. The blanch gelatinizes the surface starch and leaches reducing sugars, which keeps the crust golden instead of dark; it also sets the interior so the par-fry does not collapse."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Drain and spread the batons on a rack to cool to room temperature, about 10 minutes. A cool, dry surface takes the dip evenly and does not steam the par-fry."
+        }
+      ]
+    },
+    {
+      "@type": "HowToSection",
+      "name": "Dip and dry",
+      "itemListElement": [
+        {
+          "@type": "HowToStep",
+          "text": "Dissolve the 3.4 g SAPP and 3.6 g dextrose in the 120 g warm water. Toss the cooled batons in the solution until it is fully absorbed, about 1 minute. SAPP chelates the iron that turns cooked potato grey; dextrose supplies the Maillard sugar. The label's 0 g added sugars caps the dextrose at about 0.3% of the finished fry, so the dose is small by design."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Spread the batons on a wire rack and dry the surface for 10 minutes, or pat dry with towels. Surface water becomes steam in the par-fry, which softens the crust and spatters the oil."
+        }
+      ]
+    },
+    {
+      "@type": "HowToSection",
+      "name": "Par-fry and freeze",
+      "itemListElement": [
+        {
+          "@type": "HowToStep",
+          "text": "Heat the 1500 g oil blend with the 48 g beef flavor to 165 °C (330 °F). Add the batons in batches that keep the oil at 160-165 °C. Fry 4 minutes, until the potatoes are cooked through and still pale. This is the par-fry: it cooks the interior and drives off surface water without setting the final color."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Lift the batons out, drain, and cool to room temperature. Freeze in a single layer for at least 2 hours, or overnight. Ice crystals rupture the cells and leave channels for steam in the final fry; this is the step that produces the fluffy interior, and skipping it gives a dense, mealy fry."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Hold the par-fried fries frozen until service. They keep 3 months in a sealed bag."
+        }
+      ]
+    },
+    {
+      "@type": "HowToSection",
+      "name": "Final fry",
+      "itemListElement": [
+        {
+          "@type": "HowToStep",
+          "text": "Heat the oil to 190 °C (375 °F). Fry the frozen batons in batches for 3 minutes, until deep golden and rigid. Starting from frozen is essential: the interior thaws and steams while the crust sets, which is the texture the double fry is for."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Drain for 30 seconds, then toss immediately with the 2.9 g salt. Salt adheres to the hot surface; salt added before frying is lost to the oil and accelerates its breakdown."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Serve within 2 minutes. The crust takes up water from the interior and softens quickly; the product is designed to be eaten at the counter."
+        }
+      ]
+    },
+    {
+      "@type": "HowToSection",
+      "name": "Adjustments",
+      "itemListElement": [
+        {
+          "@type": "HowToStep",
+          "text": "Salt: the 2.9 g dose assumes a beef flavor at 13.8% sodium. With unsalted beef tallow, use 4.6 g salt; the total sodium is the label's 260 mg per 108.6 g either way."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Color: increase dextrose to 4.2 g per batch if the fries are too pale; reduce it if they darken before the interior cooks. The 0 g sugars label caps the total at about 4.5 g per 1.09 kg. Do not increase SAPP to fix color; SAPP is a chelator, not a browning agent."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Flavor: keep the beef flavor at 3.1% of the oil. More reads as a roast-beef note; with tallow it adds about 0.13 g saturated fat per 100 g, moving the per-serving value from 2.1 to 2.2 g, still inside the label's 0.5 g rounding."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Oil: the 5% partially hydrogenated soybean oil brings saturated fat to 1.9 g/100 g. A pure canola-corn blend gives about 1.5 g/100 g and a slightly softer crust."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Freezing: 2 hours is the minimum; overnight is better. The par-fried fries can be frozen for 3 months."
+        }
+      ]
+    }
+  ],
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "servingSize": "1 medium order (108.6 g)",
+    "calories": "320 calories",
+    "fatContent": "15 grams",
+    "saturatedFatContent": "2 grams",
+    "transFatContent": "0 grams",
+    "cholesterolContent": "0 milligrams",
+    "sodiumContent": "260 milligrams",
+    "carbohydrateContent": "43 grams",
+    "fiberContent": "4 grams",
+    "sugarContent": "0 grams",
+    "proteinContent": "5 grams"
+  },
+  "isBasedOn": [
+    "https://web.archive.org/web/20261208080105/https://www.mcdonalds.com/us/en-us/product/medium-french-fries.html",
+    "https://web.archive.org/web/20250403080100/https://www.mcdonalds.com/dnaapp/itemList?country=US&language=en&showLiveData=true&nutrient_req=Y&item=200567()-204393()-201234()-203568()",
+    "https://web.archive.org/web/20260528212218/https://www.mcdonalds.com/dnaapp/itemList?country=US&language=en&showLiveData=true&nutrient_req=Y&item=200066%28%29-200068%28%29-",
+    "https://web.archive.org/web/20261114150832/https://www.mcdonalds.com/us/en-us/product/large-french-fries.html",
+    "https://web.archive.org/web/20220503010701/https://www.mcdonalds.com/dnaapp/itemList?country=US&language=en&showLiveData=true&nutrient_req=Y&item=200020()-200611()-200639()-200615()-200632()-200612()-200642()-200641()-203057()-203058()-203063()-200674()-200668()-200613()-200648()-200647()-200630()-200340()-200092()-200066()-201234()-200083()"
+  ],
+  "comment": "Per 100 g: 292.1 kcal, 13.9 g fat, 1.90 g saturated fat, 39.8 g carbohydrate, 3.74 g fiber, 0.42 g sugars, 4.75 g protein, 240.1 mg sodium, 14.0 mg calcium and 596.6 mg potassium against label values of 294.7 / 13.8 / 1.8 / 39.6 / 3.7 / 0 / 4.6 / 239.5 / 13.8 / 598.6; every counted nutrient is inside its rounding increment (4.6 kcal, 0.46 g fat, 0.23 g saturated fat, 0.46 g carbohydrate, 0.46 g fiber, 0.46 g sugars, 0.46 g protein, 4.6 mg sodium, 2.3 mg calcium, 9.2 mg potassium per 100 g). Per medium order of 108.6 g: 317.2 kcal, 15.1 g fat, 2.06 g saturated fat, 43.2 g carbohydrate, 4.06 g fiber, 0.46 g sugars, 5.16 g protein and 260.7 mg sodium against 320 / 15 / 2 / 43 / 4 / 0 / 5 / 260. The 108.6 g serving is the panel's own basis: 320 kcal divided by 294.7 kcal/100 g. Composition per 100 g: 46.74 g potato solids (from 225 g peeled raw potato), 38.42 g water, 13.50 g fry oil, 0.43 g beef flavor, 0.33 g dextrose, 0.31 g sodium acid pyrophosphate and 0.27 g salt. The printed order potatoes > oil > dextrose > SAPP > salt is reproduced; the beef flavor sits inside the oil at 3.1%, below the 5% hydrogenated soybean fraction, so the parenthetical order also holds. Dextrose, SAPP and salt are each about 0.3 g/100 g. The 0 g total and added sugars label caps dextrose below 0.46 g/100 g, and the 239.5 mg sodium then constrains the split. Because salt is printed last, it cannot exceed SAPP; with dextrose capped by the sugar label, SAPP and salt are capped too, and the 239.5 mg sodium total requires the beef flavor to supply at least about 9 mg. The model's split (dextrose 0.33, SAPP 0.31, salt 0.27, flavor 0.43) puts about 106 mg in salt, 64 mg in SAPP, 59 mg in the flavor and 10 mg in the potato; a flavor at 0.10 g with dextrose, SAPP and salt at 0.36 g each is also admissible. The flavor is a sodium source at roughly 14%, not a negligible garnish. The medium panel is unchanged between the 2022-05 and 2025-04 captures except for potassium (320 kcal, 15 g fat, 43 g carbohydrate, 5 g protein and 260 mg sodium per serving; 670 mg potassium in 2022, 650 mg in 2025). The 2% difference in the per-100-g macros is the serving-weight basis (111 g in 2022, 108.6 g in 2025), not a reformulation; the 3% potassium difference is within the analytical variation of the two panels. The 2022 large order (490 kcal, 23 g fat, 66 g carbohydrate, 400 mg sodium at 168 g) and the 2026 small order (230 kcal, 11 g fat, 31 g carbohydrate, 190 mg sodium at 78 g) agree with the medium per 100 g to within 2% on fat, carbohydrate, sodium and potassium. The protein per-100-g values differ by up to 17% (3.8 to 4.6 g) because the 3 g, 5 g and 7 g per-serving values are rounded to the nearest gram, which dominates at these serving sizes. The panel does not resolve the flavor/SAPP/salt split: sodium is the only labelled nutrient that sees them, and the flavor's sodium is assumed at 13.8%. At the model's 59 mg flavor sodium, a flavor at 10% sodium would weigh 0.59 g and at 20% 0.30 g, both inside the parenthetical order; the lower bound is about 0.07 g at 13.8% sodium, so the flavor mass is not determined by the panel. Trans fat is not a fitted row: the 5% partially hydrogenated soybean oil contributes an estimated 0.07-0.14 g/100 g, below the 0.5 g per serving that rounds to the label's 0 g. The potato mineral retention is 62% for potassium, 52% for calcium and 56% for iron; the 50-71% range is set by FDC 168442 (NDB 11402, frozen par-fried) and FDC 170440 (boiled, peeled). The label's 598.6 mg potassium fixes the potato mass; the same process predicts 14.0 mg calcium against 13.8 and about 1.0 mg iron against the label's 0.9. The potato vector is USDA FDC 170026 for carbohydrate, protein, fat and energy, FDC 170440 for fiber, and the mineral retention is consistent with FDC 168442 (NDB 11402)."
+}

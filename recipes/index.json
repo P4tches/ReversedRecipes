@@ -1,6 +1,7 @@
 {
   "recipes": [
     "snapple-raspberry-ice-tea.json",
-    "stouffers-mac-and-cheese.json"
+    "stouffers-mac-and-cheese.json",
+    "mcdonalds-fries.json"
   ]
 }
